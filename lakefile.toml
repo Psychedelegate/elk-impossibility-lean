@@ -1,0 +1,16 @@
+name = "elk-impossibility-lean"
+version = "0.1.0"
+keywords = ["math", "ai-safety", "ai-alignment", "elk", "eliciting-latent-knowledge", "causal-influence-diagrams", "goal-misgeneralization"]
+defaultTargets = ["ElkImpossibility"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "ElkImpossibility"

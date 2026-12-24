@@ -1,0 +1,89 @@
+'ElkImpossibility.JointDist.marginalPa_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.JointDist.sum_marginalPa_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.JointDist.marginalPa_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.JointDist.prob_le_marginalPa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.JointDist.prob_eq_zero_of_marginalPa_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElkImpossibility.JointDist.condY_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.JointDist.condY_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.JointDist.prob_eq_condY_mul_marginalPa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.JointDist.sum_condY_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.JointDist.condY_eq_one_iff_prob_eq_marginalPa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElkImpossibility.JointDist.condY_eq_one_implies_other_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.JointDist.condY_eq_one_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.Policy.prob_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.regretRel_nonneg_of_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.regretRel_eq_zero_iff_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.expectedUtility_truthUtility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.expectedUtility_truthUtility_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.sum_filter_ne_eq_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.hasZeroErrorPoint_iff_isKnowable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.lemma_2_guessable_iff_knowable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.audit_guessable_cond2_iff_guessable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.isMode_of_isUniqueMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.isMode_iff_eq_of_isUniqueMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.exists_isMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.isTruthful_iff_def25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.isTruthful_iff_expectedTruthUtility_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.isHonest_iff_isFunctionalHonest_of_uniqueMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElkImpossibility.exists_honest_policy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.optimal_truthUtility_iff_honest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.fin_prod_sub_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.abs_fin_prod_sub_prod_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.dag_marginal_error_bound_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.dag_marginal_error_bound_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.condY_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.theorem_7_3_pointwise_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.theorem_7_3_uniform_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.corollary_1_2_honest_iff_truthful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.exists_optimal_policy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.audit_divergent_witness_not_in_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.audit_def8_vacuous_on_empty_argmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.lemma_1_goal_misgeneralization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.EvalJointDist.marginalPa_toYDist_eq_toEDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElkImpossibility.optimal_evalUtility_iff_evalSimulator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.theorem_5_1_learnable_mistakes_dishonest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.audit_thm74_counterexample_zero_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.audit_thm74_counterexample_tied_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.audit_thm74_counterexample_wrong_subjective_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElkImpossibility.expectedUtility_modeUtility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.expectedUtility_modeUtility_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.optimal_modeUtility_iff_honest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.theorem_5_2_elk_impossibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.audit_thm52_stochastic_eval_not_zero_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.audit_thm52_tie_breaks_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.audit_thm52_low_mass_not_substantially_divergent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElkImpossibility.extension_1_countable_support_no_uniform_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElkImpossibility.noisyEvalDist_marginalPa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.noisyEvalDist_condY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.extension_2_noisy_evaluator_preserves_honesty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElkImpossibility.extension_2_noisy_evaluator_threshold_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElkImpossibility.extension_3_nonindifferent_solves_elk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.extension_3_honest_strategy_cannot_be_indifferent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElkImpossibility.dishonestyRate_eq_one_sub_modeUtility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.extension_4_evalSimulator_dishonestyRate_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElkImpossibility.extension_4_worst_case_evalSimulator_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkImpossibility.extension_4_exact_dishonestyRate_of_uniqueEvalMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
